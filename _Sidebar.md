@@ -1,0 +1,1 @@
+I always believe that if you know where to go, the world will make way for you!
